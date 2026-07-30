@@ -1,0 +1,25 @@
+{
+  "name": "fh-family-connect",
+  "version": "1.0.0",
+  "description": "Digital cascade screening notification for Singapore's National FH Genetic Testing Programme — INFS3605 / BackT Healthcare Technology",
+  "type": "module",
+  "main": "server.js",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node seed.js",
+    "reset": "node seed.js --force",
+    "test": "node e2e.test.js"
+  },
+  "dependencies": {},
+  "keywords": [
+    "familial-hypercholesterolaemia",
+    "cascade-screening",
+    "healthhub",
+    "singapore",
+    "sqlite"
+  ],
+  "license": "MIT"
+}

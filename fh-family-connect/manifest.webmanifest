@@ -1,0 +1,22 @@
+{
+  "name": "FH Family Connect",
+  "short_name": "FH Connect",
+  "description": "Digital cascade screening for Singapore's National FH Genetic Testing Programme",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#16273d",
+  "theme_color": "#0f4c5c",
+  "lang": "en",
+  "categories": ["health", "medical"],
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Share with my family", "url": "/?go=share", "description": "Send a cascade screening alert" },
+    { "name": "Book a consultation", "url": "/?go=booking", "description": "Find a subsidised appointment" }
+  ]
+}

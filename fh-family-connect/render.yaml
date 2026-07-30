@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: fh-family-connect
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: FH_ENGINE_MINUTES
+        value: "30"
